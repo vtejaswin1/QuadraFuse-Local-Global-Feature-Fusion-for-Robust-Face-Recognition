@@ -1,0 +1,2 @@
+# QuadraFuse-Local-Global-Feature-Fusion-for-Robust-Face-Recognition
+Designed and implemented a novel convolutional neural network (CNN) architectural enhancement that combines quadrant-based local feature extraction with global feature learning to improve robustness in face recognition systems. Improved model accuracy from 71% to 78.95% and enhanced performance under partial occlusion and pose variations.
